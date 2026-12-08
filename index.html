@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Justine Jade Coma — BSIT student, full-stack web developer, and IoT/AI builder.">
+    <title>Justine Jade Coma | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="site-header" id="home">
+        <nav class="navbar container">
+            <a class="logo" href="#home" aria-label="Justine Jade Coma home">
+                <span class="logo-mark">&lt;/&gt;</span>
+                <span>justine<span class="logo-dot">.</span>dev</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </nav>
+
+        <div class="hero container">
+            <div class="hero-copy">
+                <div class="terminal-label">
+                    <span class="terminal-dot"></span>
+                    <span>available for projects &amp; collaboration</span>
+                </div>
+
+                <p class="eyebrow">Hello, I'm Justine Jade</p>
+                <h1>Building the web,<br><span>one system at a time.</span></h1>
+
+                <p class="hero-description">
+                    I'm a BSIT student focused on full-stack web development, database systems,
+                    and IoT/AI integration. I turn real-world community and operational needs into
+                    clean, reliable software.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">
+                        View My Projects <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a class="btn btn-secondary" href="#contact">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="hero-meta">
+                    <span><i class="fa-solid fa-location-dot"></i> Digos City, Davao del Sur</span>
+                    <span><i class="fa-solid fa-graduation-cap"></i> BS Information Technology</span>
+                </div>
+            </div>
+
+            <div class="hero-code" aria-label="Developer introduction">
+                <div class="code-window">
+                    <div class="window-bar">
+                        <div class="window-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="window-title">justine.js</span>
+                        <span class="window-spacer"></span>
+                    </div>
+                    <div class="code-body">
+                        <div><span class="line-number">01</span><span class="purple">const</span> <span class="blue">developer</span> = {</div>
+                        <div><span class="line-number">02</span>&nbsp;&nbsp;name: <span class="green">'Justine Jade Coma'</span>,</div>
+                        <div><span class="line-number">03</span>&nbsp;&nbsp;role: <span class="green">'BSIT Student &amp; Developer'</span>,</div>
+                        <div><span class="line-number">04</span>&nbsp;&nbsp;focus: <span class="green">'Full-Stack Web &amp; IoT'</span>,</div>
+                        <div><span class="line-number">05</span>&nbsp;&nbsp;stack: [</div>
+                        <div><span class="line-number">06</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="green">'PHP'</span>, <span class="green">'Laravel'</span>, <span class="green">'MySQL'</span>,</div>
+                        <div><span class="line-number">07</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="green">'Python'</span>, <span class="green">'Java'</span>, <span class="green">'Raspberry Pi'</span></div>
+                        <div><span class="line-number">08</span>&nbsp;&nbsp;],</div>
+                        <div><span class="line-number">09</span>&nbsp;&nbsp;mindset: <span class="green">'Ship practical solutions'</span></div>
+                        <div><span class="line-number">10</span>};</div>
+                        <div class="cursor-line"><span class="line-number">11</span><span class="purple">developer</span>.<span class="blue">build</span>();<span class="cursor"></span></div>
+                    </div>
+                </div>
+                <div class="floating-badge badge-one"><i class="fa-brands fa-php"></i> PHP &amp; MySQL</div>
+                <div class="floating-badge badge-two"><i class="fa-brands fa-laravel"></i> Laravel</div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section container" id="about">
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <div>
+                    <p class="eyebrow">About me</p>
+                    <h2>A student who loves <span>building real systems.</span></h2>
+                </div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="lead">
+                        I'm Justine Jade Coma, a BS Information Technology student specializing in
+                        full-stack web systems, database architecture, and applied IoT solutions.
+                    </p>
+                    <p>
+                        I learn best by shipping functional software that solves actual workflow
+                        bottlenecks—from healthcare adherence tracking and barangay service queues
+                        to automated aquaponics monitoring.
+                    </p>
+                    <p>
+                        My workflow spans relational database modeling in MySQL, backend logic in
+                        PHP and Laravel, Python data pipelines, and clean, responsive frontends.
+                    </p>
+
+                    <div class="about-stats">
+                        <div>
+                            <strong>04+</strong>
+                            <span>Systems built</span>
+                        </div>
+                        <div>
+                            <strong>BSIT</strong>
+                            <span>Information Technology</span>
+                        </div>
+                        <div>
+                            <strong>Full-Stack</strong>
+                            <span>Web, DB &amp; IoT</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <div class="profile-placeholder">
+                        <img src="images/profile.jpg" alt="Justine Jade Coma">
+                    </div>
+                    <div class="about-card-info">
+                        <span class="mono-label">developer.profile</span>
+                        <h3>Justine Jade Coma</h3>
+                        <p>BSIT Student · Full-Stack Web Developer</p>
+                    </div>
+                    <div class="status">
+                        <span class="status-dot"></span>
+                        Building QuietKaLungs &amp; AquaGuard
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="skills">
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <div>
+                    <p class="eyebrow">My toolkit</p>
+                    <h2>Skills I use to <span>build.</span></h2>
+                </div>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                    <div>
+                        <h3>HTML &amp; CSS</h3>
+                        <p>Semantic layouts, responsive grids, custom themes, and accessible UI.</p>
+                    </div>
+                    <span class="skill-tag">Frontend</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-brands fa-php"></i></div>
+                    <div>
+                        <h3>PHP</h3>
+                        <p>PDO database layers, session auth, CSRF security, and REST APIs.</p>
+                    </div>
+                    <span class="skill-tag">Backend</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-brands fa-laravel"></i></div>
+                    <div>
+                        <h3>Laravel</h3>
+                        <p>MVC architecture, Eloquent ORM, migrations, seeders, and Blade views.</p>
+                    </div>
+                    <span class="skill-tag">Framework</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                    <div>
+                        <h3>MySQL</h3>
+                        <p>Normalized schemas, foreign keys, indexing, and Workbench modeling.</p>
+                    </div>
+                    <span class="skill-tag">Database</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                    <div>
+                        <h3>Python &amp; ML</h3>
+                        <p>Data preprocessing, computer vision annotation, and predictive modeling.</p>
+                    </div>
+                    <span class="skill-tag">AI / Data</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <div>
+                        <h3>IoT &amp; Raspberry Pi</h3>
+                        <p>Sensor integration, infrared camera telemetry, and automated alerts.</p>
+                    </div>
+                    <span class="skill-tag">Hardware</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+                    <div>
+                        <h3>Java</h3>
+                        <p>Object-oriented programming and desktop management applications.</p>
+                    </div>
+                    <span class="skill-tag">Programming</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                    <div>
+                        <h3>VS Code &amp; Git</h3>
+                        <p>Version control, local server stacks, and structured debugging.</p>
+                    </div>
+                    <span class="skill-tag">Tools</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container" id="certificates">
+            <div class="section-heading">
+                <span class="section-number">04</span>
+                <div>
+                    <p class="eyebrow">Certifications &amp; Workshops</p>
+                    <h2>Continuous learning &amp; <span>training.</span></h2>
+                </div>
+            </div>
+
+            <article class="cert-card">
+                <div class="cert-preview">
+                    <img src="images/va-workshop-certificate.png" alt="Certificate of Participation - Digos F2F VA Workshop">
+                </div>
+
+                <div class="cert-details">
+                    <div class="project-card-top">
+                        <span class="project-kicker">Certificate of Participation</span>
+                        <span class="project-year">December 4, 2026</span>
+                    </div>
+                    <h3>Digos F2F VA Workshop</h3>
+                    <p class="cert-issuer">Issued by <strong>VA Rookies</strong> &amp; <strong>Sangguniang Kabataan – Barangay Zone II, Digos City</strong></p>
+                    <p>
+                        Completed a full-day intensive workshop covering Virtual Assistance fundamentals,
+                        niche selection, AI productivity tools, resume and portfolio building, skill stacking,
+                        rate setting, client acquisition, and interview preparation.
+                    </p>
+                    <div class="tech-stack">
+                        <span>Virtual Assistance</span>
+                        <span>AI Tools</span>
+                        <span>Portfolio Building</span>
+                        <span>Client Operations</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="section container featured-section" id="projects">
+            <div class="section-heading">
+                <span class="section-number">03</span>
+                <div>
+                    <p class="eyebrow">Projects</p>
+                    <h2>Systems I have <span>built.</span></h2>
+                </div>
+            </div>
+
+            <!-- Flagship Featured Project -->
+            <article class="featured-project">
+                <div class="project-preview">
+                    <div class="preview-browser">
+                        <img class="project-screenshot" src="images/barangay-service-system.png" alt="Barangay Service System dashboard">
+                    </div>
+                </div>
+
+                <div class="project-details">
+                    <span class="project-kicker">Featured system · 2nd Year</span>
+                    <h3>Barangay Service System</h3>
+                    <p>
+                        An administrative operations dashboard built to track community incident
+                        reports, assign field personnel, filter workflow states, and export
+                        service metrics in real time.
+                    </p>
+
+                    <div class="project-features">
+                        <div><i class="fa-solid fa-check"></i> Role-based Super Admin panel</div>
+                        <div><i class="fa-solid fa-check"></i> Live workflow queue filtering</div>
+                        <div><i class="fa-solid fa-check"></i> Personnel assignment &amp; archiving</div>
+                        <div><i class="fa-solid fa-check"></i> Summary data export &amp; metrics</div>
+                    </div>
+
+                    <div class="tech-stack">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <a class="btn btn-primary" href="#contact">
+                            Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                        <span class="project-note">Deployed for local workflow testing</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Additional Systems Grid -->
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-card-thumb">
+                        <img src="images/quietkalungs.png" alt="QuietKaLungs TB Treatment Monitoring System">
+                    </div>
+                    <div class="project-card-top">
+                        <span class="project-kicker">Healthcare Web App</span>
+                        <span class="project-year">2026</span>
+                    </div>
+                    <h3>QuietKaLungs</h3>
+                    <p>
+                        A TB treatment monitoring and adherence system for Digos Super Health Center
+                        featuring role-based patient/admin portals, daily dose logging, sputum test
+                        scheduling, and automated SMS refill/missed-dose alerts with retry fallback.
+                    </p>
+                    <div class="tech-stack">
+                        <span>PHP 8</span>
+                        <span>MySQL</span>
+                        <span>PDO</span>
+                        <span>SMS API</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card-thumb">
+                        <img src="images/aquaguard.png" alt="AquaGuard IoT Aquaponics and AI System">
+                    </div>
+                    <div class="project-card-top">
+                        <span class="project-kicker">Capstone Project</span>
+                        <span class="project-year">2026</span>
+                    </div>
+                    <h3>AquaGuard IoT &amp; AI</h3>
+                    <p>
+                        An IoT-based aquaponics water quality monitor (pH, EC, Dissolved Oxygen,
+                        Temperature) paired with Raspberry Pi NoIR infrared computer vision for
+                        crayfish mortality detection, time-series forecasting, and multi-platform alerts.
+                    </p>
+                    <div class="tech-stack">
+                        <span>Raspberry Pi</span>
+                        <span>Python</span>
+                        <span>Computer Vision</span>
+                        <span>IoT Sensors</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card-thumb">
+                        <img src="images/pos-cafe.png" alt="POS Cafe Management System">
+                    </div>
+                    <div class="project-card-top">
+                        <span class="project-kicker">Desktop Application · 1st Year</span>
+                        <span class="project-year">2024</span>
+                    </div>
+                    <h3>POS Cafe Management System</h3>
+                    <p>
+                        A point-of-sale and inventory tracking system built during my first year of
+                        BSIT to handle order billing, menu item management, and daily sales summaries.
+                    </p>
+                    <div class="tech-stack">
+                        <span>Java</span>
+                        <span>MySQL</span>
+                        <span>OOP</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container" id="learning">
+            <div class="section-heading">
+                <span class="section-number">04</span>
+                <div>
+                    <p class="eyebrow">Developer journey</p>
+                    <h2>Learning today, <span>building tomorrow.</span></h2>
+                </div>
+            </div>
+
+            <div class="journey-grid">
+                <div class="journey-card">
+                    <span class="journey-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                    <h3>Full-Stack Systems</h3>
+                    <p>Designing secure authentication, normalized databases, and clean user interfaces from scratch.</p>
+                </div>
+                <div class="journey-card">
+                    <span class="journey-icon"><i class="fa-solid fa-bell"></i></span>
+                    <h3>Automation &amp; Alerts</h3>
+                    <p>Building background schedulers, SMS notification pipelines, and real-time hardware telemetry.</p>
+                </div>
+                <div class="journey-card">
+                    <span class="journey-icon"><i class="fa-solid fa-lightbulb"></i></span>
+                    <h3>Applied Problem Solving</h3>
+                    <p>Translating local health center, barangay, and agricultural workflows into working software.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <p class="eyebrow">05 · Get in touch</p>
+                    <h2>Let's build something <span>useful.</span></h2>
+                    <p class="contact-description">
+                        Whether it's a web system, database project, or collaboration opportunity,
+                        feel free to reach out.
+                    </p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-row">
+                        <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                        <div>
+                            <small>Email</small>
+                            <p><a href="mailto:justinejadecoma@gmail.com">justinejadecoma@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-icon"><i class="fa-brands fa-facebook"></i></span>
+                        <div>
+                            <small>Facebook</small>
+                            <p><a href="https://www.facebook.com/share/1FeRhSZxM5/" target="_blank" rel="noopener noreferrer">Connect with me on Facebook</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-icon"><i class="fa-solid fa-paper-plane"></i></span>
+                        <div>
+                            <small>Message me</small>
+                            <p><a href="mailto:justinejadecoma@gmail.com?subject=Portfolio%20Inquiry">Send me an email</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <div>
+                <a class="logo" href="#home">
+                    <span class="logo-mark">&lt;/&gt;</span>
+                    <span>justine<span class="logo-dot">.</span>dev</span>
+                </a>
+                <p>Learning. Building. Improving.</p>
+            </div>
+            <div class="footer-right">
+                <span>&copy; 2026 Justine Jade Coma</span>
+                <a href="#home">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const body = document.body;
+        const themeToggle = document.getElementById('themeToggle');
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        const scrollProgress = document.getElementById('scrollProgress');
+
+        const savedTheme = localStorage.getItem('portfolio-theme');
+        if (savedTheme === 'light') {
+            body.classList.add('light');
+            themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+        }
+
+        themeToggle.addEventListener('click',() => {
+            body.classList.toggle('light');
+            const isLight = body.classList.contains('light');
+            localStorage.setItem('portfolio-theme',isLight ? 'light' : 'dark');
+            themeToggle.innerHTML = isLight
+                ? '<i class="fa-solid fa-sun"></i>'
+                : '<i class="fa-solid fa-moon"></i>';
+        });
+
+        menuToggle.addEventListener('click',() => {
+            const open = navLinks.classList.toggle('open');
+            menuToggle.setAttribute('aria-expanded',open);
+            menuToggle.innerHTML = open
+                ? '<i class="fa-solid fa-xmark"></i>'
+                : '<i class="fa-solid fa-bars"></i>';
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click',() => {
+                navLinks.classList.remove('open');
+                menuToggle.setAttribute('aria-expanded','false');
+                menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+            });
+        });
+
+        window.addEventListener('scroll',() => {
+            const scrollTop = window.scrollY;
+            const pageHeight = document.documentElement.scrollHeight - window.innerHeight;
+            scrollProgress.style.width = pageHeight > 0 ? `${(scrollTop / pageHeight) * 100}%` : '0%';
+        });
+    </script>
+</body>
+</html>
